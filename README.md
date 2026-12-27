@@ -1,2 +1,2 @@
 # Theory of Everything: All is Epistemic
-Experimental implementation and benchmarking of classical, quantum-electron, and full Hermitian computational architectures.
+A collection of python simulations in support of the Theory of Everything: All is Epistemic
