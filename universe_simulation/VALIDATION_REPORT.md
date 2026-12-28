@@ -23,3 +23,7 @@
 
 ## Interpretation
 These are implementation and internal-consistency results for the declared finite model only. Zero mass drift is a bookkeeping check, not proof of full energy-momentum conservation. The gravity sector is not GR. Star, supernova and black-hole components are subgrid tracer proxies. The I-field and OIP are phenomenological lattice systems. No wormhole driver was enabled. The 33.8 Gyr endpoint is a requested numerical horizon, not a prediction about the actual future of the universe.
+
+## Rerun 002 — v0.2.0
+
+The exact baseline was rerun to 33.8 Gyr (1,659 steps, 68 samples). Nine tests passed. A 5D SU(2) spin-2 rotation representation passed commutator and Casimir checks with maximum residual below 9e-16; this is not a massless graviton mapping. The other requested full-physics sectors remain unimplemented or unresolved. See `RERUN_002.md` and `rerun_v0_2/derivation_audit.json`.
