@@ -1,0 +1,61 @@
+{
+  "experiment": "TOE Universe Derivation-Integrated Rerun 002",
+  "version": "0.2.0",
+  "status": "baseline rerun completed; requested full physics integrations not yet derived/implemented",
+  "q5_spin2_representation_test": {
+    "representation": "irreducible SU(2) spin j=2 on C^5",
+    "Jz_eigenvalues": [
+      2,
+      1,
+      0,
+      -1,
+      -2
+    ],
+    "max_algebra_error": 8.881784197001252e-16,
+    "algebra_test_passed": true,
+    "physical_graviton_mapping": "NOT ESTABLISHED: massive-spin-2 rotation representation only; massless 3+1D graviton helicities, Lorentz/gauge dynamics and intertwiner remain unproven."
+  },
+  "sectors": [
+    {
+      "id": "001",
+      "sector": "Interacting Standard Model QFT",
+      "status": "NOT IMPLEMENTED"
+    },
+    {
+      "id": "002",
+      "sector": "GR-consistent gravity",
+      "status": "NOT IMPLEMENTED"
+    },
+    {
+      "id": "003",
+      "sector": "Graviton-to-Q5 mapping",
+      "status": "ALGEBRA TEST PASSED; PHYSICAL MAP UNRESOLVED"
+    },
+    {
+      "id": "004",
+      "sector": "Hydrogen chemistry and stellar evolution",
+      "status": "NOT IMPLEMENTED"
+    },
+    {
+      "id": "005",
+      "sector": "Relativistic black-hole dynamics",
+      "status": "NOT IMPLEMENTED"
+    },
+    {
+      "id": "006",
+      "sector": "Emergent galaxies and observational validation",
+      "status": "NOT IMPLEMENTED"
+    },
+    {
+      "id": "007",
+      "sector": "I-field/OIP gravitational coupling",
+      "status": "UNRESOLVED; PHENOMENOLOGICAL FIELDS ONLY"
+    },
+    {
+      "id": "008",
+      "sector": "Physical wormhole solutions",
+      "status": "NOT IMPLEMENTED"
+    }
+  ],
+  "global_conclusion": "The 33.8 Gyr approximate Newtonian/tracer baseline was reproduced. Only the finite-dimensional SU(2) spin-2 algebra embedding was newly tested. None of the eight requested sectors is integrated as a complete physical solver."
+}
