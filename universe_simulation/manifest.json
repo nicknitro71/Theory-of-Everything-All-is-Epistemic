@@ -1,0 +1,26 @@
+{
+  "project": "TOE Universe Simulation",
+  "version": "0.1.0",
+  "status": "reproducible multiscale research prototype; not a complete physical TOE simulation",
+  "cosmological_horizon_Gyr": 33.8,
+  "framework": {
+    "A0": "foundational premise",
+    "PIA": "Standard Model field/species inventory and typed truncation contract",
+    "HIA": "typed state spaces, operator algebras, relations, vertices, constraints, dynamics and measurements",
+    "Q5": "five-dimensional internal-register hypothesis; 24 traceless Hermitian generators; not five massless graviton helicities",
+    "gravity": "Newtonian N-body plus cosmological-constant acceleration; GR recovery not yet implemented",
+    "I_field": "phenomenological scalar field subsystem; coupling to matter/gravity disabled pending derivation",
+    "OIP": "separate phenomenological order-parameter subsystem",
+    "omega_sector": "exact-symmetry and perturbation-response diagnostics; toy-model scope",
+    "black_holes": "subgrid sink/accretion proxy, not relativistic horizon dynamics",
+    "wormholes": "disabled speculative driver; no traversable geometry or GR solution claimed"
+  },
+  "finite_realization": {
+    "space": "3D periodic cubic volume",
+    "gravity": "pairwise softened Newtonian force plus Lambda term",
+    "integration": "kick-drift-kick leapfrog with fixed nominal timestep and shortened final step",
+    "subgrid": ["density-threshold star formation", "supernova feedback proxy", "black-hole gas accretion proxy"],
+    "limitations": ["not full Standard Model QFT", "no radiation transport or chemistry network", "no relativistic compact-object solver", "no derived graviton-Q5 map", "no validated wormhole dynamics"]
+  },
+  "reproducibility": {"seed": 1701, "configuration_file": "config.json", "outputs": ["snapshots.csv", "diagnostics.csv", "summary.json", "universe_evolution.png"]}
+}
