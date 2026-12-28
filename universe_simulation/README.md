@@ -26,3 +26,8 @@ python -m unittest tests -v
 The 24 generators are an operator basis, not 24 propagating fields. The five-level Q5 register is not identified with the two radiative helicities of a massless spin-2 field in 3+1D. The gravity engine is Newtonian, not GR. Black holes are sink tracers, not relativistic horizons. The I-field and OIP dynamics are phenomenological and not yet derived as covariant couplings. The bounded HIA vertex registry is not a complete Standard Model interaction generator. No traversable wormhole solution is implemented. Passing software tests is not empirical validation.
 
 See `manifest.json` and `VALIDATION_REPORT.md` for the frozen finite-realization contract and baseline results. The complete release package, including preserved prior experiment archives and datasets, is distributed as `TOE_UNIVERSE_SIMULATION_v0.1.0.zip` in the accompanying ChatGPT deliverable.
+
+
+## v0.2.0 derivation-integrated rerun
+
+See `RERUN_002.md` and `rerun_v0_2/derivation_audit.json`. The new tests establish a 5D SU(2) spin-2 rotation representation only; they do not establish the massless graviton map. The original approximate Newtonian/tracer baseline was rerun to 33.8 Gyr; none of the eight requested full physics solvers is claimed to be implemented.
