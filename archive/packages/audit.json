@@ -1,0 +1,13 @@
+{
+  "scope": "finite formal counterexample audit, not physical universe simulation",
+  "candidate_global_laws": ["identity deterministic", "four-cycle deterministic", "branching relational", "normalized stochastic kernel"],
+  "all_candidate_relations_closed_on_same_four_state_space": true,
+  "unique_succession_selected": false,
+  "determinism_selected": false,
+  "fundamental_probability_selected": false,
+  "event_discreteness_selected": false,
+  "physical_time_selected": false,
+  "k3_physical_successor_rule_derived": false,
+  "local_marginals_determine_global_state": false,
+  "conclusion": "A0/K3/WUEA-001 as currently formalized underdetermine the physical global succession law."
+}

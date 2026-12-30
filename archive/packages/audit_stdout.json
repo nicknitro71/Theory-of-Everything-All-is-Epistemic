@@ -1,0 +1,20 @@
+{
+  "states": 4,
+  "identity_closed": true,
+  "cycle_closed": true,
+  "branching_closed": true,
+  "identity_deterministic": true,
+  "cycle_deterministic": true,
+  "branching_deterministic": false,
+  "stochastic_rows_normalized": true,
+  "local_global_composition_counterexample": {
+    "same_local_marginals": true,
+    "global_states_distinct": true,
+    "local_density": "I/2 for each subsystem",
+    "global_states": [
+      "(|00>+|11>)/sqrt(2)",
+      "(|00>-|11>)/sqrt(2)"
+    ]
+  },
+  "conclusion": "closure plus K3-compatible bookkeeping does not select unique succession, probability, or time topology"
+}
