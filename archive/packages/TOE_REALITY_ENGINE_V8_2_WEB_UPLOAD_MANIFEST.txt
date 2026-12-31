@@ -1,0 +1,9 @@
+TOE REALITY ENGINE V8.2 — WEB UPLOAD SET
+Upload all four files to the same website directory. The CORE archive contains the V8.2 overlay, documentation, tests, results and provenance. The other three are exact source/dependency archives retained separately to avoid duplicate payloads.
+
+TOE_REALITY_ENGINE_V8_2_CORE.zip	33228	SHA256 0b00a3c00c8675517f63444179341224d3f1c45614b06d004be79803a64cc496
+TOE_REALITY_ENGINE_V8_2_V7_SOURCE.zip	43426180	SHA256 96c7b55f5a1046ac18c766004fc41d524ab4ca1f24061afe0428b244cfeace8f
+TOE_REALITY_ENGINE_V8_2_UNIVERSE_REBUILD_004.zip	36798390	SHA256 b85dc00c685160cc8be4ea71e5aff123f0ee6e73a89a5465c1efc7a4521f0a6d
+TOE_REALITY_ENGINE_V8_2_RESEARCH_STACK_003.zip	6739550	SHA256 0f37fb17df36f1ffb083c1345f726c7ce7b32a4f048195b067b9d4f7982686f6
+
+Reassembly: these are independent ZIP files; do not concatenate them. Extract CORE and, if desired, the three dependency ZIPs alongside it.
